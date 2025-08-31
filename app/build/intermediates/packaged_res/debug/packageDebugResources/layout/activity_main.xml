@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/btnPL"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Premier League (PL) ⚽" />
+
+        <Button
+            android:id="@+id/btnPD"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="LaLiga (PD) 🇪🇸"
+            android:layout_marginTop="12dp" />
+
+        <Button
+            android:id="@+id/btnSA"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Serie A (SA) 🇮🇹"
+            android:layout_marginTop="12dp" />
+
+        <Button
+            android:id="@+id/btnBL1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bundesliga (BL1) 🇩🇪"
+            android:layout_marginTop="12dp" />
+
+        <Button
+            android:id="@+id/btnFL1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ligue 1 (FL1) 🇫🇷"
+            android:layout_marginTop="12dp" />
+    </LinearLayout>
+</ScrollView>

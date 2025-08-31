@@ -1,0 +1,30 @@
+R_DEF: Internal format may change without notice
+local
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+id awayTeam
+id btnBL1
+id btnCrearCuenta
+id btnCrearCuentaReg
+id btnFL1
+id btnInicioDeSesion
+id btnPD
+id btnPL
+id btnSA
+id btnVolver
+id etConfirmarContrasenaReg
+id etContrasena
+id etContrasenaReg
+id etUsuario
+id etUsuarioReg
+id homeTeam
+id recyclerResultados
+id score
+id textView2
+layout activity_login
+layout activity_main
+layout activity_register
+layout activity_resultados
+layout item_match
+mipmap ic_launcher
+mipmap ic_launcher_round
